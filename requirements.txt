@@ -1,0 +1,9 @@
+ipython==8.12.3
+langchain_core==0.3.34
+langchain_experimental==0.3.4
+langchain_openai==0.3.4
+langgraph==0.2.70
+pandas==2.2.3
+pydantic==2.10.6
+typing_extensions==4.12.2
+python-dotenv==1.0.1

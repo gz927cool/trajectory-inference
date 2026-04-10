@@ -1,0 +1,5 @@
+tmp/*
+.specstory/*
+.vscode/*
+__pycache__
+.env
